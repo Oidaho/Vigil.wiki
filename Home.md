@@ -11,4 +11,4 @@
 
 Do you want to install Vigil on your VK Group too? Use this [**guide**]()!
 
-**За помощью по TOASTER обращайтесь к:** [@Oidaho](https://github.com/Oidaho)
+**For help with Vigil, please contact:** [@Oidaho](https://github.com/Oidaho)
