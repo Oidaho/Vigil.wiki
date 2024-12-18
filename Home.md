@@ -9,6 +9,6 @@
 - 👷 Technical information
     - ...
 
-Do you want to install Vigil on your community too? Use this [**guide**] ()!
+Do you want to install Vigil on your community too? Use this [**guide**]()!
 
 **За помощью по TOASTER обращайтесь к:** [@Oidaho](https://github.com/Oidaho)
