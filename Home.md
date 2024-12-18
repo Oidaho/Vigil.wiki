@@ -1,6 +1,6 @@
 👋 Welcome to the `Vigil` project WIKI!
 
-❗Навигация:
+❗Navigation:
 - 👨 User Information
     - ⚠️[Sanctions system]()
     - ⚙ [Commands]()
