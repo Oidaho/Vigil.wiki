@@ -1,1 +1,3 @@
-Welcome to the Vigil wiki!
+Эта страница является вспомогательной.
+
+Для перехода к основной документации WIKI откройте [Главную страницу](https://github.com/Oidaho/Vigil/wiki/).
